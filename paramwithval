@@ -1,0 +1,21 @@
+#!/bin/bash
+while [ -n "$1" ]
+do 
+case "$1" in
+-a) echo "found the -a" ;;
+-b) param="$2"
+echo "found the -b with value $param"
+shift ;;
+-c) echo "found the -c" ;;
+--) shift
+break ;;
+*) echo "$1 not found" ;;
+esac
+shift
+done
+count=1
+for param in "$@"
+do
+echo "param #$count: $param"
+count=$(( $count + 1 ))
+done

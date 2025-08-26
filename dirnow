@@ -1,0 +1,7 @@
+#!/bin/bash
+# first script
+echo "Текущий каталог:"
+pwd
+echo "Пользователь вошел в:"
+whoami
+

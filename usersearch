@@ -1,0 +1,9 @@
+#1?bin?bash
+user=lunevspring 
+if grep $user /etc/passwd
+then 
+echo "Пользователь $user существует"
+elif ls /home
+then
+echo "Пользователь $user не существует, но в любом случае есть каталог под /home"
+fi

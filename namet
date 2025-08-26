@@ -1,0 +1,7 @@
+#!/bin/bash
+if read -t 5 -p "enter yout name:" name
+then
+echo "hello $name"
+else
+echo "time is over"
+fi

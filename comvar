@@ -1,0 +1,3 @@
+#!/bin?bash
+dirhome=`pwd`
+echo $dirhome

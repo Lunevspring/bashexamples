@@ -1,0 +1,8 @@
+#!/bin/bash
+function sum {
+read -p "enter value:" value
+echo "add value"
+return $(( $value + 10 ))
+}
+sum
+echo "new value is $?"

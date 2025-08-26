@@ -1,0 +1,9 @@
+#!/bin/bash
+str1=txt
+str2="txt one"
+if [ $str1 \> "$str2" ]
+then
+echo "$str1 больше $str2"
+else 
+echo "$str1 меньше $str2"
+fi

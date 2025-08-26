@@ -1,0 +1,13 @@
+#!/bin/bash
+function func {
+echo "example of using"
+}
+count=1
+while [ $count -le 3 ]
+do
+func
+count=$(( $count + 1 ))
+done
+echo "end loop"
+func
+echo "end scr"

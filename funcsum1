@@ -1,0 +1,8 @@
+#!/bin/bash
+function sumr {
+read -p "enter a value: " value
+echo $(( $value + 10 ))
+}
+result=$( sumr)
+echo "result is $result"
+

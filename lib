@@ -1,0 +1,3 @@
+function summ {
+echo $(( $1 + $2 ))
+}

@@ -1,0 +1,4 @@
+#!/bin/bash
+. ./lib
+result=$(summ 4 14)
+echo "result $result"

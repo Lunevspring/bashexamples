@@ -1,0 +1,14 @@
+#!/bin/bash
+function rec {
+if [ $1 -eq 1 ] 
+then
+echo 1 
+else 
+local temp=$(( $1 - 1 ))
+local res=$(rec $temp)
+echo $(( $res * $1))
+fi
+}
+read -p "value: " value
+res=$(rec $value)
+echo "factorial $value is $res"

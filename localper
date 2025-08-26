@@ -1,0 +1,8 @@
+#!/bin/bash
+function locsum {
+local temp=$[ $value +5 ]
+echo "temp $temp"
+}
+temp=4
+locsum
+echo "temp out $temp" 
